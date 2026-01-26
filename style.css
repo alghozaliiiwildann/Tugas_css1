@@ -4,37 +4,30 @@
 }
 
 
-.judul2 {
+.container2 {
     color: blue;
     text-align: center;
     background-color: rgb(24, 19, 10);
 }
 
-.hello {
+.contaainer1 {
     color: yellow;
     background-color: green;
 }
 
 .container {
-    background-color: white;
-}
- p {
-    color:blue; 
-    text-align: center;
-    background-color:  rgb(24, 19, 10);
- }
-
-.judul3 {
-    background-color: rgb(187, 255, 16);
+    background-color: rgb(250, 66, 66);
+    color: rgb(209, 200, 200);
 }
 
-.p2 {
+
+.p.container4 {
     color: black;
     text-align: start;
     background-color: rgb(255, 255, 255);
 }
 
-.p3 {
+.container3 {
     color:white;
     text-align: end;
     background-color: rgb(181, 68, 68);
